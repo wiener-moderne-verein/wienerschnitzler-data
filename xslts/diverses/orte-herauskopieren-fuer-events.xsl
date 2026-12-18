@@ -10,7 +10,7 @@
         select="document('../../data/editions/xml/wienerschnitzler_distinctPlaces.xml')/tei:TEI/tei:text/tei:body/tei:listPlace"/>
     
     <!-- Template: alle Orte durchlaufen -->
-    <xsl:template match="tei:place[tei:desc[@type='entity_type']= 'Museum (K.MUS)' or tei:placeName[contains(., 'Kaiserpanorama')]]">
+    <xsl:template match="tei:place[tei:desc[@type='entity_type']= 'Museum' or tei:placeName[contains(., 'Kaiserpanorama')]]">
       <xsl:element name="place" namespace="http://www.tei-c.org/ns/1.0">
           <xsl:copy-of select="@xml:id"></xsl:copy-of>
           <xsl:variable name="current-id" select="@xml:id"/>

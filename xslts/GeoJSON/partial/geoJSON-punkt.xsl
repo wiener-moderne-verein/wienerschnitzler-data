@@ -4,6 +4,7 @@
     xmlns:map="http://www.w3.org/2005/xpath-functions/map"
     xmlns:mam="whatever"
     xmlns:tei="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="#all">
+    <xsl:include href="../../partial/ortstypen.xsl"/>
     <xsl:param name="bewohner" select="document('../../../data/indices/living-working-in.xml')"/>
     <xsl:key match="tei:place" use="@xml:id" name="bewohner-key"/>
 
@@ -93,7 +94,8 @@
         <xsl:variable name="entity-type" select="$input-placeNode/tei:desc[@type = 'entity_type']"/>
         <!-- Bewohner-Angaben nur für Gebäude u. ä. -->
         <xsl:variable name="bewohner-relevant" as="xs:boolean"
-            select="starts-with($entity-type, 'R.') or contains($entity-type, 'ebäude') or contains($entity-type, 'ohnung') or contains($entity-type, 'otel') or contains($entity-type, 'heater') or contains($entity-type, '(K.')"/>
+            select="mam:ist-adresse-oder-gebaeude($input-placeNode)"/>
+        <xsl:variable name="geonames-code" select="mam:ortstyp-geonames($input-placeNode)"/>
         <xsl:variable name="bewohner-eintrag"
             select="key('bewohner-key', $input-placeNode/@xml:id, $bewohner)"/>
         <xsl:variable name="properties" as="map(*)" select="
@@ -114,8 +116,9 @@
                     then map { 'geonames': string($input-placeNode/tei:idno[@subtype = 'geonames'][1]) } else (),
                 if ($entity-type)
                     then map {
-                        'abbr': string($entity-type[1]),
-                        'type': string($input-placeNode/tei:desc[@type = 'entity_type_literal'][1])
+                        (: GeoNames-Code; bei Typen ohne Code die Bezeichnung :)
+                        'abbr': if ($geonames-code != '') then $geonames-code else string($entity-type[1]),
+                        'type': string($entity-type[1])
                     } else (),
                 if ($bewohner-relevant and $bewohner-eintrag/tei:noteGrp[1]/tei:note[@type = 'lebt'][1])
                     then map { 'wohnort': mam:personen-array($bewohner-eintrag/tei:noteGrp[1]/tei:note[@type = 'lebt']/tei:persName) } else (),

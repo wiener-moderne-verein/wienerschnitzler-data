@@ -6,7 +6,7 @@
     <xsl:param name="externalDoc"
         select="document('../../data/editions/xml/wienerschnitzler_distinctPlaces.xml')"/>
     <xsl:param name="ortstypen" select="document('../../data/indices/ortstypen.xml')"/>
-    <xsl:key name="ortstypenmatch" match="*:item" use="*:abbreviation"/>
+    <xsl:key name="ortstypenmatch" match="*:item" use="*:id"/>
     <!-- Default behavior: shallow copy -->
     <xsl:mode on-no-match="shallow-copy"/>
     <!-- Output settings -->
@@ -34,13 +34,21 @@
     </xsl:template>
     <xsl:template match="tei:desc[@type = 'entity_type']">
         <xsl:copy-of select="."/>
-        <xsl:if test="key('ortstypenmatch', ., $ortstypen)">
-            <xsl:element name="desc" namespace="http://www.tei-c.org/ns/1.0">
-                <xsl:attribute name="type">
-                    <xsl:text>entity_type_literal</xsl:text>
-                </xsl:attribute>
-                <xsl:value-of select="key('ortstypenmatch', ., $ortstypen)//*:name"/>
-            </xsl:element>
+        <!-- Die PMB liefert die Bezeichnung direkt in entity_type; entity_type_literal bleibt
+            für bestehende Nutzer der Datei erhalten -->
+        <xsl:element name="desc" namespace="http://www.tei-c.org/ns/1.0">
+            <xsl:attribute name="type">
+                <xsl:text>entity_type_literal</xsl:text>
+            </xsl:attribute>
+            <xsl:value-of select="normalize-space(.)"/>
+        </xsl:element>
+        <!-- Neue oder umbenannte Typen melden: ohne passenden Eintrag fehlt im Frontend die
+            englische Übersetzung -->
+        <xsl:if
+            test="not(key('ortstypenmatch', ../tei:desc[@type = 'entity_type_id'][1], $ortstypen)/*:name[@xml:lang = 'de'] = normalize-space(.))">
+            <xsl:message
+                select="concat('Ortstyp fehlt in data/indices/ortstypen.xml: ', normalize-space(.), ' (ID ', ../tei:desc[@type = 'entity_type_id'][1], ', ', ../@xml:id, ')')"
+            />
         </xsl:if>
     </xsl:template>
     <xsl:template match="tei:titleStmt/tei:title[1]">

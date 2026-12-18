@@ -3,6 +3,7 @@
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
     xmlns:mam="whatever"
     xmlns:tei="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="#all">
+    <xsl:include href="../../partial/ortstypen.xsl"/>
 
     <!-- Erzeugt einen Timeline-Eintrag als XDM-Map -->
     <xsl:function name="mam:macht-punkt" as="map(*)">
@@ -29,13 +30,12 @@
             if ($timespan-begin = $timespan-end)
             then $timespan-begin
             else concat($timespan-begin, '/', $timespan-end)"/>
-        <xsl:variable name="entity-type" select="$input-placeNode/tei:desc[@type = 'entity_type'][1]"/>
         <xsl:sequence select="
             map {
                 'id': $id,
                 'title': normalize-space($input-placeNode/tei:placeName[1]),
                 'timestamp': [ $timestamp ],
-                'type': if (starts-with($entity-type, 'A.') or starts-with($entity-type, 'P.') or $entity-type = 'BSO')
+                'type': if (mam:ist-siedlung-oder-gebiet($input-placeNode))
                     then 'p' (: größerer Ort, Land etc. :)
                     else 'a' (: Adresse: Straße, Haus, Monument etc. :)
             }"/>

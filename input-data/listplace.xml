@@ -12,13 +12,30 @@
            </sourceDesc>
         </fileDesc>
        <revisionDesc>
-          <change when-iso="2026-12-18">serialized</change>
+          <change when-iso="2026-12-19">serialized</change>
        </revisionDesc>
     </teiHeader>
     <text>
         <body>
            <p>Some text here.</p>
-           <listPlace><place xml:id="pmb649248">
+           <listPlace><place xml:id="pmb649280">
+  <placeName>[heizbares Arbeitszimmer von Hofmannsthal in Rodaun, 1919]</placeName>
+  <desc type="entity_type">Zimmer</desc>
+  <desc type="entity_type_id">5286</desc>
+  <desc type="entity_type_wikidata">Q180516</desc>
+<location type="located_in_place">
+  <placeName key="pmb73">XXIII., Liesing</placeName>
+  <geo>48,13333 16,3</geo>
+</location>
+<location type="located_in_place">
+  <placeName key="pmb173">Rodaun</placeName>
+  <geo>48,132793312328 16,256152195922</geo>
+</location>
+  <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/649280/</idno>
+<listBibl>
+    <bibl type="collections" n="24">manually created entity</bibl>
+</listBibl>
+</place><place xml:id="pmb649248">
   <placeName>Schloss Neubeuern</placeName>
   <desc type="entity_type">Schloss</desc>
   <desc type="entity_type_id">41</desc>
@@ -16752,10 +16769,6 @@
   <desc type="entity_type_wikidata">Q35054</desc>
 <location type="coords">
   <geo>48,202185 16,364235</geo>
-</location>
-<location type="located_in_place">
-  <placeName key="pmb341176">Schillerplatz</placeName>
-  <geo>49,48660229369825 8,462224034133115</geo>
 </location>
 <location type="located_in_place">
   <placeName key="pmb51">I., Innere Stadt</placeName>
@@ -58651,11 +58664,11 @@
     <bibl type="collections" n="87">Sch&#246;nberg-Briefe: Universal-Edition und Dreililien</bibl>
 </listBibl>
 </place><place xml:id="pmb341176">
-  <placeName>Schillerplatz</placeName>
-  <desc type="entity_type">Geb&#228;ude</desc>
-  <desc type="entity_type_id">24</desc>
-  <desc type="entity_type_geonames">S.BLDG</desc>
-  <desc type="entity_type_wikidata">Q41176</desc>
+  <placeName>Schillerplatz [Mannheim]</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>49,48660229369825 8,462224034133115</geo>
 </location>
@@ -77333,6 +77346,10 @@
 </note>
 </place><place xml:id="pmb292785">
   <placeName>Linn&#233;platz</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>48,236579 16,338333</geo>
 </location>
@@ -81599,6 +81616,10 @@
 </listBibl>
 </place><place xml:id="pmb289968">
   <placeName>Stara Fu&#382;ina</placeName>
+  <desc type="entity_type">Ortschaft</desc>
+  <desc type="entity_type_id">1412</desc>
+  <desc type="entity_type_geonames">P.PPL</desc>
+  <desc type="entity_type_wikidata">Q486972</desc>
 <location type="coords">
   <geo>46,289722 13,895556</geo>
 </location>
@@ -104429,6 +104450,10 @@
 </note>
 </place><place xml:id="pmb256372">
   <placeName>Stra&#223;e von Gibraltar</placeName>
+  <desc type="entity_type">Meerenge</desc>
+  <desc type="entity_type_id">2026</desc>
+  <desc type="entity_type_geonames">H.STRT</desc>
+  <desc type="entity_type_wikidata">Q37901</desc>
 <location type="coords">
   <geo>35,97388888888889 -5,516111111111111</geo>
 </location>
@@ -113860,6 +113885,10 @@
 </listBibl>
 </place><place xml:id="pmb251046">
   <placeName>Hahnenmoos</placeName>
+  <desc type="entity_type">Wiese</desc>
+  <desc type="entity_type_id">4356</desc>
+  <desc type="entity_type_geonames">V.MDW</desc>
+  <desc type="entity_type_wikidata">Q7777019</desc>
 <location type="coords">
   <geo>46,459822 7,504241</geo>
 </location>
@@ -122431,6 +122460,10 @@
 </listBibl>
 </place><place xml:id="pmb246286">
   <placeName>Marmarameer</placeName>
+  <desc type="entity_type">Meer</desc>
+  <desc type="entity_type_id">65</desc>
+  <desc type="entity_type_geonames">H.SEA</desc>
+  <desc type="entity_type_wikidata">Q165</desc>
 <location type="coords">
   <geo>40,75 28,0</geo>
 </location>
@@ -148331,6 +148364,9 @@
 </listBibl>
 </place><place xml:id="pmb199923">
   <placeName>Caf&#233; Schiller</placeName>
+  <desc type="entity_type">Kaffeehaus</desc>
+  <desc type="entity_type_id">20</desc>
+  <desc type="entity_type_wikidata">Q261335</desc>
 <location type="coords">
   <geo>52,512204 13,393233</geo>
 </location>
@@ -148790,28 +148826,6 @@
 <note type="image">
   <figure>
     <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mariahissen_2009.jpg/250px-Mariahissen_2009.jpg"/>
-  </figure>
-</note>
-</place><place xml:id="pmb199760">
-  <placeName>Holmenkollbakken</placeName>
-<location type="coords">
-  <geo>59,963888888889 10,667777777778</geo>
-</location>
-<location type="located_in_place">
-  <placeName key="pmb36296">Oslo</placeName>
-  <geo>59,91273 10,74609</geo>
-</location>
-  <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/199760/</idno>
-  <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q33572</idno>
-  <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Holmenkollbakken</idno>
-  <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb199760.html</idno>
-<listBibl>
-    <bibl type="collections" n="24">manually created entity</bibl>
-    <bibl type="collections" n="43">Wiener Schnitzler &#8211; Schnitzlers Wien</bibl>
-</listBibl>
-<note type="image">
-  <figure>
-    <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/19-08-25-Oslo_Holmenkollenbakken-RalfR.jpg/250px-19-08-25-Oslo_Holmenkollenbakken-RalfR.jpg"/>
   </figure>
 </note>
 </place><place xml:id="pmb199756">
@@ -155812,6 +155826,10 @@
 </listBibl>
 </place><place xml:id="pmb190962">
   <placeName>Matschakerhof</placeName>
+  <desc type="entity_type">Wohngeb&#228;ude</desc>
+  <desc type="entity_type_id">36</desc>
+  <desc type="entity_type_geonames">S.HSE</desc>
+  <desc type="entity_type_wikidata">Q3947</desc>
 <location type="coords">
   <geo>48,207537 16,37078</geo>
 </location>
@@ -221487,6 +221505,10 @@
 </note>
 </place><place xml:id="pmb92603">
   <placeName>Wiednertheater</placeName>
+  <desc type="entity_type">Theater</desc>
+  <desc type="entity_type_id">4</desc>
+  <desc type="entity_type_geonames">S.THTR</desc>
+  <desc type="entity_type_wikidata">Q24354</desc>
 <location type="coords">
   <geo>48,199478 16,364351</geo>
 </location>
@@ -221563,6 +221585,10 @@
 </note>
 </place><place xml:id="pmb92599">
   <placeName>Wenzelsplatz</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>50,081801 14,426889</geo>
 </location>
@@ -222813,6 +222839,10 @@
 </listBibl>
 </place><place xml:id="pmb92521">
   <placeName>Schottentor</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>48,213964 16,362489</geo>
 </location>
@@ -223535,6 +223565,10 @@
 </listBibl>
 </place><place xml:id="pmb92474">
   <placeName>Rappersbichl</placeName>
+  <desc type="entity_type">Ortschaft</desc>
+  <desc type="entity_type_id">1412</desc>
+  <desc type="entity_type_geonames">P.PPL</desc>
+  <desc type="entity_type_wikidata">Q486972</desc>
 <location type="coords">
   <geo>46,532636 11,439133</geo>
 </location>
@@ -223698,6 +223732,10 @@
 </listBibl>
 </place><place xml:id="pmb92464">
   <placeName>Probst-Ubald-Weg</placeName>
+  <desc type="entity_type">Stra&#223;e</desc>
+  <desc type="entity_type_id">26</desc>
+  <desc type="entity_type_geonames">R.ST</desc>
+  <desc type="entity_type_wikidata">Q79007</desc>
 <location type="coords">
   <geo>48,28228 16,333907</geo>
 </location>
@@ -223845,6 +223883,10 @@
 </listBibl>
 </place><place xml:id="pmb92453">
   <placeName>Portland Street</placeName>
+  <desc type="entity_type">Stra&#223;e</desc>
+  <desc type="entity_type_id">26</desc>
+  <desc type="entity_type_geonames">R.ST</desc>
+  <desc type="entity_type_wikidata">Q79007</desc>
 <location type="coords">
   <geo>51,486256 -0,089572</geo>
 </location>
@@ -224005,6 +224047,10 @@
 </listBibl>
 </place><place xml:id="pmb92442">
   <placeName>Petersberg</placeName>
+  <desc type="entity_type">H&#252;gel</desc>
+  <desc type="entity_type_id">1729</desc>
+  <desc type="entity_type_geonames">T.HLL</desc>
+  <desc type="entity_type_wikidata">Q54050</desc>
 <location type="coords">
   <geo>46,951858 14,40158</geo>
 </location>
@@ -224807,6 +224853,10 @@
 </listBibl>
 </place><place xml:id="pmb92386">
   <placeName>Marienplatz</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>48,137423 11,575178</geo>
 </location>
@@ -225274,7 +225324,11 @@
     <bibl type="collections" n="43">Wiener Schnitzler &#8211; Schnitzlers Wien</bibl>
 </listBibl>
 </place><place xml:id="pmb92353">
-  <placeName>Kurhauspark</placeName>
+  <placeName>Kurhauspark [Reichenau an der Rax]</placeName>
+  <desc type="entity_type">Park</desc>
+  <desc type="entity_type_id">19</desc>
+  <desc type="entity_type_geonames">L.PRK</desc>
+  <desc type="entity_type_wikidata">Q22698</desc>
 <location type="coords">
   <geo>47,696629 15,843363</geo>
 </location>
@@ -225652,6 +225706,10 @@
   <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb92333.html</idno>
 </place><place xml:id="pmb92332">
   <placeName>Kellerleitenweg</placeName>
+  <desc type="entity_type">Wanderweg</desc>
+  <desc type="entity_type_id">39</desc>
+  <desc type="entity_type_geonames">R.TRL</desc>
+  <desc type="entity_type_wikidata">Q628179</desc>
 <location type="coords">
   <geo>47,511208 11,077492</geo>
 </location>
@@ -226135,6 +226193,10 @@
 </listBibl>
 </place><place xml:id="pmb92303">
   <placeName>Innschlucht</placeName>
+  <desc type="entity_type">Schlucht</desc>
+  <desc type="entity_type_id">4386</desc>
+  <desc type="entity_type_geonames">T.GRGE</desc>
+  <desc type="entity_type_wikidata">Q3699460</desc>
 <location type="coords">
   <geo>46,506997 9,860075</geo>
 </location>
@@ -226441,6 +226503,9 @@
 </listBibl>
 </place><place xml:id="pmb92289">
   <placeName>Hochstrahlbrunnen</placeName>
+  <desc type="entity_type">Brunnen</desc>
+  <desc type="entity_type_id">4359</desc>
+  <desc type="entity_type_wikidata">Q483453</desc>
 <location type="coords">
   <geo>48,198389 16,376</geo>
 </location>
@@ -226769,8 +226834,12 @@
 </place><place xml:id="pmb92268">
   <placeName>Hainbuch</placeName>
   <placeName type="legacy-name-merge">Hainbuch</placeName>
+  <desc type="entity_type">Ortschaft</desc>
+  <desc type="entity_type_id">1412</desc>
+  <desc type="entity_type_geonames">P.PPL</desc>
+  <desc type="entity_type_wikidata">Q486972</desc>
 <location type="coords">
-  <geo>48,281272 16,172067</geo>
+  <geo>48,28089 16,17392</geo>
 </location>
 <location type="located_in_place">
   <placeName key="pmb1003">Nieder&#246;sterreich</placeName>
@@ -227663,6 +227732,10 @@
 </note>
 </place><place xml:id="pmb92214">
   <placeName>Donaul&#228;nde</placeName>
+  <desc type="entity_type">Stra&#223;e</desc>
+  <desc type="entity_type_id">26</desc>
+  <desc type="entity_type_geonames">R.ST</desc>
+  <desc type="entity_type_wikidata">Q79007</desc>
 <location type="coords">
   <geo>48,269204 16,362836</geo>
 </location>
@@ -227703,7 +227776,11 @@
   <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/92212/</idno>
   <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb92212.html</idno>
 </place><place xml:id="pmb92211">
-  <placeName>Domplatz</placeName>
+  <placeName>Piazza del Duomo [Milano]</placeName>
+  <desc type="entity_type">Platz</desc>
+  <desc type="entity_type_id">21</desc>
+  <desc type="entity_type_geonames">S.SQR</desc>
+  <desc type="entity_type_wikidata">Q174782</desc>
 <location type="coords">
   <geo>45,463734 9,19083</geo>
 </location>
@@ -227786,6 +227863,10 @@
 </listBibl>
 </place><place xml:id="pmb92206">
   <placeName>Doblhoffpark</placeName>
+  <desc type="entity_type">Park</desc>
+  <desc type="entity_type_id">19</desc>
+  <desc type="entity_type_geonames">L.PRK</desc>
+  <desc type="entity_type_wikidata">Q22698</desc>
 <location type="coords">
   <geo>48,008204 16,225261</geo>
 </location>
@@ -228156,6 +228237,10 @@
 </listBibl>
 </place><place xml:id="pmb92178">
   <placeName>Br&#228;uningsattel</placeName>
+  <desc type="entity_type">Bergr&#252;cken</desc>
+  <desc type="entity_type_id">4129</desc>
+  <desc type="entity_type_geonames">T.RDGE</desc>
+  <desc type="entity_type_wikidata">Q740445</desc>
 <location type="coords">
   <geo>47,668862 13,794191</geo>
 </location>
@@ -228240,6 +228325,10 @@
 </listBibl>
 </place><place xml:id="pmb92173">
   <placeName>Bognergasse</placeName>
+  <desc type="entity_type">Stra&#223;e</desc>
+  <desc type="entity_type_id">26</desc>
+  <desc type="entity_type_geonames">R.ST</desc>
+  <desc type="entity_type_wikidata">Q79007</desc>
 <location type="coords">
   <geo>48,210246 16,368165</geo>
 </location>
@@ -228624,6 +228713,10 @@
 </note>
 </place><place xml:id="pmb92148">
   <placeName>Arbiensgate</placeName>
+  <desc type="entity_type">Stra&#223;e</desc>
+  <desc type="entity_type_id">26</desc>
+  <desc type="entity_type_geonames">R.ST</desc>
+  <desc type="entity_type_wikidata">Q79007</desc>
 <location type="coords">
   <geo>59,914954 10,727258</geo>
 </location>
@@ -241277,8 +241370,8 @@
   <idno type="URL" subtype="geonames">https://sws.geonames.org/3152136/</idno>
   <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb90903.html</idno>
   <idno type="URL" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb90903.html</idno>
+  <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q34771</idno>
 <listBibl>
-    <bibl type="collections" n="13">No WikiData-ID found</bibl>
     <bibl type="collections" n="43">Wiener Schnitzler &#8211; Schnitzlers Wien</bibl>
 </listBibl>
 </place><place xml:id="pmb90901">
@@ -280136,6 +280229,11 @@
 <listBibl>
     <bibl type="collections" n="77">Karl Kraus: SemanticKraus</bibl>
 </listBibl>
+<note type="image">
+  <figure>
+    <graphic url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%C3%85rhus_city_trafikhavn.jpg/250px-%C3%85rhus_city_trafikhavn.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail"/>
+  </figure>
+</note>
 </place><place xml:id="pmb55392">
   <placeName>Balatonf&#252;red</placeName>
   <placeName type="legacy-name-merge">Balatonf&#252;red</placeName>
@@ -299876,6 +299974,11 @@
   <idno type="URL" subtype="gnd">https://d-nb.info/gnd/4049657-0</idno>
   <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q3085</idno>
   <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Reutlingen</idno>
+<note type="image">
+  <figure>
+    <graphic url="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Reutlingen_T%C3%BCbinger_Tor_2012-04.jpg/250px-Reutlingen_T%C3%BCbinger_Tor_2012-04.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail"/>
+  </figure>
+</note>
 </place><place xml:id="pmb49690">
   <placeName>Mayerling</placeName>
   <placeName type="legacy-name-merge">Mayerling</placeName>
@@ -308502,6 +308605,11 @@
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
   <note type="references">None </note>
+<note type="image">
+  <figure>
+    <graphic url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Louisville_montage.jpg/250px-Louisville_montage.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail"/>
+  </figure>
+</note>
 </place><place xml:id="pmb48491">
   <placeName>Biddenden</placeName>
   <placeName type="legacy-name">Biddenden, Kent</placeName>

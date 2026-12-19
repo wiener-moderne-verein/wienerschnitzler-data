@@ -1,0 +1,1580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ortstypen der PMB (Vokabular seit Dezember 2026). <id> entspricht entity_type_id im PMB-Export,
+<geonames> und <wikidata> den gleichnamigen Codes (nicht jeder Typ hat beide). Der deutsche Name ist die
+Bezeichnung aus der PMB und muss mit ihr übereinstimmen, weil das Frontend darüber die englische
+Übersetzung findet. Die englischen Namen werden hier gepflegt. -->
+<list>
+    <item>
+        <id>2</id>
+        <wikidata>Q131183</wikidata>
+        <name xml:lang="de">Kabarett</name>
+        <name xml:lang="en">Cabaret</name>
+    </item>
+    <item>
+        <id>3</id>
+        <wikidata>Q184644</wikidata>
+        <name xml:lang="de">Konservatorium</name>
+        <name xml:lang="en">Conservatory</name>
+    </item>
+    <item>
+        <id>4</id>
+        <geonames>S.THTR</geonames>
+        <wikidata>Q24354</wikidata>
+        <name xml:lang="de">Theater</name>
+        <name xml:lang="en">Theatre</name>
+    </item>
+    <item>
+        <id>5</id>
+        <wikidata>Q18674739</wikidata>
+        <name xml:lang="de">Veranstaltungsgebäude</name>
+        <name xml:lang="en">Event venue</name>
+    </item>
+    <item>
+        <id>6</id>
+        <wikidata>Q1007870</wikidata>
+        <name xml:lang="de">Kunstgalerie</name>
+        <name xml:lang="en">Art gallery</name>
+    </item>
+    <item>
+        <id>7</id>
+        <wikidata>Q858012</wikidata>
+        <name xml:lang="de">Bierhaus</name>
+        <name xml:lang="en">Beer house</name>
+    </item>
+    <item>
+        <id>8</id>
+        <geonames>S.MUS</geonames>
+        <wikidata>Q33506</wikidata>
+        <name xml:lang="de">Museum</name>
+        <name xml:lang="en">Museum</name>
+    </item>
+    <item>
+        <id>10</id>
+        <geonames>S.OPRA</geonames>
+        <wikidata>Q153562</wikidata>
+        <name xml:lang="de">Oper</name>
+        <name xml:lang="en">Opera house</name>
+    </item>
+    <item>
+        <id>12</id>
+        <geonames>S.HTL</geonames>
+        <wikidata>Q27686</wikidata>
+        <name xml:lang="de">Hotel</name>
+        <name xml:lang="en">Hotel</name>
+    </item>
+    <item>
+        <id>13</id>
+        <name xml:lang="de">Teil eines Landes</name>
+        <name xml:lang="en">Part of a country</name>
+    </item>
+    <item>
+        <id>15</id>
+        <geonames>S.UNIV</geonames>
+        <wikidata>Q3918</wikidata>
+        <name xml:lang="de">Universität</name>
+        <name xml:lang="en">University</name>
+    </item>
+    <item>
+        <id>16</id>
+        <wikidata>Q192350</wikidata>
+        <name xml:lang="de">Ministerium</name>
+        <name xml:lang="en">Ministry</name>
+    </item>
+    <item>
+        <id>17</id>
+        <name xml:lang="de">Gastgewerbegebäude</name>
+        <name xml:lang="en">Hospitality building</name>
+    </item>
+    <item>
+        <id>19</id>
+        <geonames>L.PRK</geonames>
+        <wikidata>Q22698</wikidata>
+        <name xml:lang="de">Park</name>
+        <name xml:lang="en">Park</name>
+    </item>
+    <item>
+        <id>20</id>
+        <wikidata>Q261335</wikidata>
+        <name xml:lang="de">Kaffeehaus</name>
+        <name xml:lang="en">Coffee house</name>
+    </item>
+    <item>
+        <id>21</id>
+        <geonames>S.SQR</geonames>
+        <wikidata>Q174782</wikidata>
+        <name xml:lang="de">Platz</name>
+        <name xml:lang="en">Square</name>
+    </item>
+    <item>
+        <id>22</id>
+        <name xml:lang="de">Lokal</name>
+        <name xml:lang="en">Bar or eatery</name>
+    </item>
+    <item>
+        <id>23</id>
+        <geonames>S.HSP</geonames>
+        <wikidata>Q16917</wikidata>
+        <name xml:lang="de">Krankenhaus</name>
+        <name xml:lang="en">Hospital</name>
+    </item>
+    <item>
+        <id>24</id>
+        <geonames>S.BLDG</geonames>
+        <wikidata>Q41176</wikidata>
+        <name xml:lang="de">Gebäude</name>
+        <name xml:lang="en">Building</name>
+    </item>
+    <item>
+        <id>25</id>
+        <name xml:lang="de">Bezirk</name>
+        <name xml:lang="en">District</name>
+    </item>
+    <item>
+        <id>26</id>
+        <geonames>R.ST</geonames>
+        <wikidata>Q79007</wikidata>
+        <name xml:lang="de">Straße</name>
+        <name xml:lang="en">Street</name>
+    </item>
+    <item>
+        <id>27</id>
+        <geonames>S.SNTR</geonames>
+        <wikidata>Q46124</wikidata>
+        <name xml:lang="de">Sanatorium</name>
+        <name xml:lang="en">Sanatorium</name>
+    </item>
+    <item>
+        <id>28</id>
+        <geonames>T.MT</geonames>
+        <wikidata>Q8502</wikidata>
+        <name xml:lang="de">Berg</name>
+        <name xml:lang="en">Mountain</name>
+    </item>
+    <item>
+        <id>29</id>
+        <geonames>S.RET</geonames>
+        <wikidata>Q213441</wikidata>
+        <name xml:lang="de">Geschäft</name>
+        <name xml:lang="en">Shop</name>
+    </item>
+    <item>
+        <id>32</id>
+        <geonames>S.RSTN</geonames>
+        <wikidata>Q55488</wikidata>
+        <name xml:lang="de">Bahnhof</name>
+        <name xml:lang="en">Railway station</name>
+    </item>
+    <item>
+        <id>33</id>
+        <geonames>S.CH</geonames>
+        <wikidata>Q16970</wikidata>
+        <name xml:lang="de">Kirche</name>
+        <name xml:lang="en">Church</name>
+    </item>
+    <item>
+        <id>34</id>
+        <geonames>S.MSTY</geonames>
+        <wikidata>Q44613</wikidata>
+        <name xml:lang="de">Kloster</name>
+        <name xml:lang="en">Monastery</name>
+    </item>
+    <item>
+        <id>35</id>
+        <geonames>S.SCH</geonames>
+        <wikidata>Q3914</wikidata>
+        <name xml:lang="de">Schule</name>
+        <name xml:lang="en">School</name>
+    </item>
+    <item>
+        <id>36</id>
+        <geonames>S.HSE</geonames>
+        <wikidata>Q3947</wikidata>
+        <name xml:lang="de">Wohngebäude</name>
+        <name xml:lang="en">Residential building</name>
+    </item>
+    <item>
+        <id>37</id>
+        <geonames>S.BDG</geonames>
+        <wikidata>Q12280</wikidata>
+        <name xml:lang="de">Brücke</name>
+        <name xml:lang="en">Bridge</name>
+    </item>
+    <item>
+        <id>38</id>
+        <wikidata>Q6256</wikidata>
+        <name xml:lang="de">Land</name>
+        <name xml:lang="en">Country</name>
+    </item>
+    <item>
+        <id>39</id>
+        <geonames>R.TRL</geonames>
+        <wikidata>Q628179</wikidata>
+        <name xml:lang="de">Wanderweg</name>
+        <name xml:lang="en">Hiking trail</name>
+    </item>
+    <item>
+        <id>41</id>
+        <wikidata>Q751876</wikidata>
+        <name xml:lang="de">Schloss</name>
+        <name xml:lang="en">Palace</name>
+    </item>
+    <item>
+        <id>42</id>
+        <name xml:lang="de">Beherbergungsgebäude</name>
+        <name xml:lang="en">Accommodation building</name>
+    </item>
+    <item>
+        <id>45</id>
+        <wikidata>Q10547643</wikidata>
+        <name xml:lang="de">Konzertsaal</name>
+        <name xml:lang="en">Concert hall</name>
+    </item>
+    <item>
+        <id>46</id>
+        <wikidata>Q41253</wikidata>
+        <name xml:lang="de">Kino</name>
+        <name xml:lang="en">Cinema</name>
+    </item>
+    <item>
+        <id>48</id>
+        <wikidata>Q24398318</wikidata>
+        <name xml:lang="de">Sakralbau</name>
+        <name xml:lang="en">Religious building</name>
+    </item>
+    <item>
+        <id>49</id>
+        <geonames>L.CONT</geonames>
+        <wikidata>Q5107</wikidata>
+        <name xml:lang="de">Kontinent</name>
+        <name xml:lang="en">Continent</name>
+    </item>
+    <item>
+        <id>51</id>
+        <geonames>S.CMTY</geonames>
+        <wikidata>Q39614</wikidata>
+        <name xml:lang="de">Friedhof</name>
+        <name xml:lang="en">Cemetery</name>
+    </item>
+    <item>
+        <id>52</id>
+        <geonames>S.ZOO</geonames>
+        <wikidata>Q43501</wikidata>
+        <name xml:lang="de">Zoo</name>
+        <name xml:lang="en">Zoo</name>
+    </item>
+    <item>
+        <id>53</id>
+        <wikidata>Q200764</wikidata>
+        <name xml:lang="de">Buchhandlung</name>
+        <name xml:lang="en">Bookshop</name>
+    </item>
+    <item>
+        <id>54</id>
+        <wikidata>Q16831714</wikidata>
+        <name xml:lang="de">Regierungsgebäude</name>
+        <name xml:lang="en">Government building</name>
+    </item>
+    <item>
+        <id>55</id>
+        <geonames>S.MNMT</geonames>
+        <wikidata>Q4989906</wikidata>
+        <name xml:lang="de">Denkmal</name>
+        <name xml:lang="en">Monument</name>
+    </item>
+    <item>
+        <id>56</id>
+        <geonames>L.AMUS</geonames>
+        <wikidata>Q194195</wikidata>
+        <name xml:lang="de">Vergnügungspark</name>
+        <name xml:lang="en">Amusement park</name>
+    </item>
+    <item>
+        <id>58</id>
+        <geonames>S.BANK</geonames>
+        <wikidata>Q22687</wikidata>
+        <name xml:lang="de">Bank</name>
+        <name xml:lang="en">Bank</name>
+    </item>
+    <item>
+        <id>59</id>
+        <geonames>S.ADMF</geonames>
+        <wikidata>Q134969203</wikidata>
+        <name xml:lang="de">Verwaltungsgebäude</name>
+        <name xml:lang="en">Administrative building</name>
+    </item>
+    <item>
+        <id>60</id>
+        <name xml:lang="de">Landschaftlicher Punkt</name>
+        <name xml:lang="en">Scenic point</name>
+    </item>
+    <item>
+        <id>62</id>
+        <wikidata>Q570116</wikidata>
+        <name xml:lang="de">Ausflugsziel</name>
+        <name xml:lang="en">Excursion destination</name>
+    </item>
+    <item>
+        <id>63</id>
+        <name xml:lang="de">Redaktionsgebäude</name>
+        <name xml:lang="en">Editorial building</name>
+    </item>
+    <item>
+        <id>64</id>
+        <geonames>S.BLDO</geonames>
+        <wikidata>Q1021645</wikidata>
+        <name xml:lang="de">Bürogebäude</name>
+        <name xml:lang="en">Office building</name>
+    </item>
+    <item>
+        <id>65</id>
+        <geonames>H.SEA</geonames>
+        <wikidata>Q165</wikidata>
+        <name xml:lang="de">Meer</name>
+        <name xml:lang="en">Sea</name>
+    </item>
+    <item>
+        <id>66</id>
+        <name xml:lang="de">Vereinslokal</name>
+        <name xml:lang="en">Club premises</name>
+    </item>
+    <item>
+        <id>67</id>
+        <wikidata>Q13164546</wikidata>
+        <name xml:lang="de">Fleischerei</name>
+        <name xml:lang="en">Butcher's shop</name>
+    </item>
+    <item>
+        <id>69</id>
+        <geonames>S.MFG</geonames>
+        <wikidata>Q83405</wikidata>
+        <name xml:lang="de">Fabrik</name>
+        <name xml:lang="en">Factory</name>
+    </item>
+    <item>
+        <id>70</id>
+        <wikidata>Q132758133</wikidata>
+        <name xml:lang="de">Ausbildungsstätte</name>
+        <name xml:lang="en">Educational institution</name>
+    </item>
+    <item>
+        <id>72</id>
+        <wikidata>Q200023</wikidata>
+        <name xml:lang="de">Schwimmbad</name>
+        <name xml:lang="en">Swimming pool</name>
+    </item>
+    <item>
+        <id>73</id>
+        <name xml:lang="de">Infrastrukturgebäude</name>
+        <name xml:lang="en">Infrastructure building</name>
+    </item>
+    <item>
+        <id>75</id>
+        <geonames>S.ITTR</geonames>
+        <wikidata>Q31855</wikidata>
+        <name xml:lang="de">Forschungseinrichtung</name>
+        <name xml:lang="en">Research institution</name>
+    </item>
+    <item>
+        <id>76</id>
+        <geonames>S.LIBR</geonames>
+        <wikidata>Q7075</wikidata>
+        <name xml:lang="de">Bibliothek</name>
+        <name xml:lang="en">Library</name>
+    </item>
+    <item>
+        <id>78</id>
+        <wikidata>Q170087</wikidata>
+        <name xml:lang="de">Volksbildungsanstalt</name>
+        <name xml:lang="en">Adult education center</name>
+    </item>
+    <item>
+        <id>81</id>
+        <geonames>S.MKT</geonames>
+        <wikidata>Q330284</wikidata>
+        <name xml:lang="de">Markt</name>
+        <name xml:lang="en">Market</name>
+    </item>
+    <item>
+        <id>82</id>
+        <wikidata>Q122889574</wikidata>
+        <name xml:lang="de">Kunsthochschule</name>
+        <name xml:lang="en">Art school</name>
+    </item>
+    <item>
+        <id>83</id>
+        <geonames>S.DIP</geonames>
+        <wikidata>Q111340181</wikidata>
+        <name xml:lang="de">Botschaft</name>
+        <name xml:lang="en">Embassy</name>
+    </item>
+    <item>
+        <id>84</id>
+        <geonames>L.PRT</geonames>
+        <wikidata>Q44782</wikidata>
+        <name xml:lang="de">Hafen</name>
+        <name xml:lang="en">Port</name>
+    </item>
+    <item>
+        <id>1107</id>
+        <geonames>A.PCLI</geonames>
+        <wikidata>Q6256</wikidata>
+        <name xml:lang="de">unabhängiger Staat</name>
+        <name xml:lang="en">Independent state</name>
+    </item>
+    <item>
+        <id>1124</id>
+        <geonames>A.ADM3</geonames>
+        <wikidata>Q12357920</wikidata>
+        <name xml:lang="de">Verwaltungseinheit 3. Ordnung</name>
+        <name xml:lang="en">Third-order administrative division</name>
+    </item>
+    <item>
+        <id>1128</id>
+        <geonames>P.PPLA3</geonames>
+        <wikidata>Q134969197</wikidata>
+        <name xml:lang="de">Hauptort einer Verwaltungseinheit 3. Ordnung</name>
+        <name xml:lang="en">Seat of a third-order administrative division</name>
+    </item>
+    <item>
+        <id>1134</id>
+        <geonames>P.PPLA2</geonames>
+        <wikidata>Q134969199</wikidata>
+        <name xml:lang="de">Hauptort einer Verwaltungseinheit 2. Ordnung</name>
+        <name xml:lang="en">Seat of a second-order administrative division</name>
+    </item>
+    <item>
+        <id>1135</id>
+        <geonames>A.ADM2</geonames>
+        <wikidata>Q12357832</wikidata>
+        <name xml:lang="de">Verwaltungseinheit 2. Ordnung</name>
+        <name xml:lang="en">Second-order administrative division</name>
+    </item>
+    <item>
+        <id>1137</id>
+        <geonames>A.ADM1</geonames>
+        <wikidata>Q10864048</wikidata>
+        <name xml:lang="de">Verwaltungseinheit 1. Ordnung</name>
+        <name xml:lang="en">First-order administrative division</name>
+    </item>
+    <item>
+        <id>1195</id>
+        <geonames>P.PPLA4</geonames>
+        <wikidata>Q134969198</wikidata>
+        <name xml:lang="de">Hauptort einer Verwaltungseinheit 4. Ordnung</name>
+        <name xml:lang="en">Seat of a fourth-order administrative division</name>
+    </item>
+    <item>
+        <id>1234</id>
+        <geonames>P.PPLX</geonames>
+        <wikidata>Q48907157</wikidata>
+        <name xml:lang="de">Ortsteil</name>
+        <name xml:lang="en">Section of a populated place</name>
+    </item>
+    <item>
+        <id>1278</id>
+        <geonames>A.PCLD</geonames>
+        <wikidata>Q161243</wikidata>
+        <name xml:lang="de">abhängiges Gebiet</name>
+        <name xml:lang="en">Dependent territory</name>
+    </item>
+    <item>
+        <id>1285</id>
+        <geonames>A.ADM3H</geonames>
+        <wikidata>Q134969187</wikidata>
+        <name xml:lang="de">historische Verwaltungseinheit 3. Ordnung</name>
+        <name xml:lang="en">Historical third-order administrative division</name>
+    </item>
+    <item>
+        <id>1297</id>
+        <geonames>A.PCLH</geonames>
+        <wikidata>Q3024240</wikidata>
+        <name xml:lang="de">historische politische Einheit</name>
+        <name xml:lang="en">Historical political entity</name>
+    </item>
+    <item>
+        <id>1298</id>
+        <geonames>A.ADMD</geonames>
+        <wikidata>Q56061</wikidata>
+        <name xml:lang="de">Verwaltungseinheit</name>
+        <name xml:lang="en">Administrative division</name>
+    </item>
+    <item>
+        <id>1399</id>
+        <geonames>T.VAL</geonames>
+        <wikidata>Q39816</wikidata>
+        <name xml:lang="de">Tal</name>
+        <name xml:lang="en">Valley</name>
+    </item>
+    <item>
+        <id>1412</id>
+        <geonames>P.PPL</geonames>
+        <wikidata>Q486972</wikidata>
+        <name xml:lang="de">Ortschaft</name>
+        <name xml:lang="en">Populated place</name>
+    </item>
+    <item>
+        <id>1415</id>
+        <geonames>P.PPLA</geonames>
+        <wikidata>Q134969200</wikidata>
+        <name xml:lang="de">Hauptort einer Verwaltungseinheit 1. Ordnung</name>
+        <name xml:lang="en">Seat of a first-order administrative division</name>
+    </item>
+    <item>
+        <id>1418</id>
+        <geonames>P.PPLC</geonames>
+        <wikidata>Q5119</wikidata>
+        <name xml:lang="de">Hauptstadt</name>
+        <name xml:lang="en">Capital</name>
+    </item>
+    <item>
+        <id>1481</id>
+        <geonames>A.PCLS</geonames>
+        <wikidata>Q134969192</wikidata>
+        <name xml:lang="de">halbautonomer Staat</name>
+        <name xml:lang="en">Semi-independent state</name>
+    </item>
+    <item>
+        <id>1485</id>
+        <geonames>T.BCH</geonames>
+        <wikidata>Q40080</wikidata>
+        <name xml:lang="de">Strand</name>
+        <name xml:lang="en">Beach</name>
+    </item>
+    <item>
+        <id>1555</id>
+        <geonames>L.RGN</geonames>
+        <wikidata>Q82794</wikidata>
+        <name xml:lang="de">Region</name>
+        <name xml:lang="en">Region</name>
+    </item>
+    <item>
+        <id>1572</id>
+        <geonames>S.ANS</geonames>
+        <wikidata>Q839954</wikidata>
+        <name xml:lang="de">archäologische Stätte</name>
+        <name xml:lang="en">Archaeological site</name>
+    </item>
+    <item>
+        <id>1574</id>
+        <geonames>A.ADM4H</geonames>
+        <wikidata>Q134969185</wikidata>
+        <name xml:lang="de">historische Verwaltungseinheit 4. Ordnung</name>
+        <name xml:lang="en">Historical fourth-order administrative division</name>
+    </item>
+    <item>
+        <id>1576</id>
+        <geonames>T.ISL</geonames>
+        <wikidata>Q23442</wikidata>
+        <name xml:lang="de">Insel</name>
+        <name xml:lang="en">Island</name>
+    </item>
+    <item>
+        <id>1577</id>
+        <geonames>H.STM</geonames>
+        <wikidata>Q4022</wikidata>
+        <name xml:lang="de">Fluss</name>
+        <name xml:lang="en">River</name>
+    </item>
+    <item>
+        <id>1580</id>
+        <geonames>A.ADM4</geonames>
+        <wikidata>Q14757767</wikidata>
+        <name xml:lang="de">Verwaltungseinheit 4. Ordnung</name>
+        <name xml:lang="en">Fourth-order administrative division</name>
+    </item>
+    <item>
+        <id>1581</id>
+        <geonames>S.CSTL</geonames>
+        <wikidata>Q23413</wikidata>
+        <name xml:lang="de">Burg</name>
+        <name xml:lang="en">Castle</name>
+    </item>
+    <item>
+        <id>1585</id>
+        <geonames>A.PCL</geonames>
+        <wikidata>Q7225121</wikidata>
+        <name xml:lang="de">politische Einheit</name>
+        <name xml:lang="en">Political entity</name>
+    </item>
+    <item>
+        <id>1586</id>
+        <geonames>S.FRM</geonames>
+        <wikidata>Q131596</wikidata>
+        <name xml:lang="de">Bauernhof</name>
+        <name xml:lang="en">Farm</name>
+    </item>
+    <item>
+        <id>1593</id>
+        <geonames>T.ISLS</geonames>
+        <wikidata>Q33837</wikidata>
+        <name xml:lang="de">Inselgruppe</name>
+        <name xml:lang="en">Archipelago</name>
+    </item>
+    <item>
+        <id>1606</id>
+        <geonames>T.VLC</geonames>
+        <wikidata>Q8072</wikidata>
+        <name xml:lang="de">Vulkan</name>
+        <name xml:lang="en">Volcano</name>
+    </item>
+    <item>
+        <id>1608</id>
+        <geonames>T.CAPE</geonames>
+        <wikidata>Q185113</wikidata>
+        <name xml:lang="de">Kap</name>
+        <name xml:lang="en">Cape</name>
+    </item>
+    <item>
+        <id>1618</id>
+        <geonames>H.LK</geonames>
+        <wikidata>Q23397</wikidata>
+        <name xml:lang="de">See</name>
+        <name xml:lang="en">Lake</name>
+    </item>
+    <item>
+        <id>1620</id>
+        <geonames>T.MTS</geonames>
+        <wikidata>Q46831</wikidata>
+        <name xml:lang="de">Gebirge</name>
+        <name xml:lang="en">Mountain range</name>
+    </item>
+    <item>
+        <id>1621</id>
+        <geonames>T.PK</geonames>
+        <wikidata>Q207326</wikidata>
+        <name xml:lang="de">Gipfel</name>
+        <name xml:lang="en">Peak</name>
+    </item>
+    <item>
+        <id>1636</id>
+        <wikidata>Q106589819</wikidata>
+        <name xml:lang="de">Erhebung</name>
+        <name xml:lang="en">Elevation</name>
+    </item>
+    <item>
+        <id>1644</id>
+        <geonames>A.TERR</geonames>
+        <wikidata>Q4835091</wikidata>
+        <name xml:lang="de">Territorium</name>
+        <name xml:lang="en">Territory</name>
+    </item>
+    <item>
+        <id>1645</id>
+        <geonames>L.RGNH</geonames>
+        <wikidata>Q1620908</wikidata>
+        <name xml:lang="de">historische Region</name>
+        <name xml:lang="en">Historical region</name>
+    </item>
+    <item>
+        <id>1646</id>
+        <geonames>S.RUIN</geonames>
+        <wikidata>Q109607</wikidata>
+        <name xml:lang="de">Ruine</name>
+        <name xml:lang="en">Ruin</name>
+    </item>
+    <item>
+        <id>1648</id>
+        <wikidata>Q375336</wikidata>
+        <name xml:lang="de">Filmstudio</name>
+        <name xml:lang="en">Film studio</name>
+    </item>
+    <item>
+        <id>1668</id>
+        <geonames>L.LCTY</geonames>
+        <wikidata>Q3257686</wikidata>
+        <name xml:lang="de">Örtlichkeit</name>
+        <name xml:lang="en">Locality</name>
+    </item>
+    <item>
+        <id>1719</id>
+        <geonames>P.PPLL</geonames>
+        <wikidata>Q188509</wikidata>
+        <name xml:lang="de">Weiler</name>
+        <name xml:lang="en">Hamlet</name>
+    </item>
+    <item>
+        <id>1720</id>
+        <geonames>P.PPLH</geonames>
+        <wikidata>Q40357935</wikidata>
+        <name xml:lang="de">historische Ortschaft</name>
+        <name xml:lang="en">Historical populated place</name>
+    </item>
+    <item>
+        <id>1721</id>
+        <geonames>P.PPLG</geonames>
+        <wikidata>Q1901835</wikidata>
+        <name xml:lang="de">Regierungssitz</name>
+        <name xml:lang="en">Seat of government</name>
+    </item>
+    <item>
+        <id>1722</id>
+        <geonames>S.EST</geonames>
+        <wikidata>Q12292478</wikidata>
+        <name xml:lang="de">Gut</name>
+        <name xml:lang="en">Estate</name>
+    </item>
+    <item>
+        <id>1725</id>
+        <geonames>T.PT</geonames>
+        <wikidata>Q24529780</wikidata>
+        <name xml:lang="de">Landzunge</name>
+        <name xml:lang="en">Promontory</name>
+    </item>
+    <item>
+        <id>1729</id>
+        <geonames>T.HLL</geonames>
+        <wikidata>Q54050</wikidata>
+        <name xml:lang="de">Hügel</name>
+        <name xml:lang="en">Hill</name>
+    </item>
+    <item>
+        <id>1778</id>
+        <wikidata>Q5996900</wikidata>
+        <name xml:lang="de">Internierungslager</name>
+        <name xml:lang="en">Internment camp</name>
+    </item>
+    <item>
+        <id>1881</id>
+        <geonames>H.SD</geonames>
+        <wikidata>Q491713</wikidata>
+        <name xml:lang="de">Sund</name>
+        <name xml:lang="en">Sound</name>
+    </item>
+    <item>
+        <id>1899</id>
+        <geonames>L.AREA</geonames>
+        <wikidata>Q134969194</wikidata>
+        <name xml:lang="de">Gebiet</name>
+        <name xml:lang="en">Area</name>
+    </item>
+    <item>
+        <id>1928</id>
+        <geonames>S.PAL</geonames>
+        <wikidata>Q16560</wikidata>
+        <name xml:lang="de">Palast</name>
+        <name xml:lang="en">Palatial residence</name>
+    </item>
+    <item>
+        <id>2001</id>
+        <geonames>R.RD</geonames>
+        <wikidata>Q34442</wikidata>
+        <name xml:lang="de">Landstraße</name>
+        <name xml:lang="en">Road</name>
+    </item>
+    <item>
+        <id>2012</id>
+        <geonames>H.GLCR</geonames>
+        <wikidata>Q35666</wikidata>
+        <name xml:lang="de">Gletscher</name>
+        <name xml:lang="en">Glacier</name>
+    </item>
+    <item>
+        <id>2013</id>
+        <geonames>T.PASS</geonames>
+        <wikidata>Q133056</wikidata>
+        <name xml:lang="de">Pass</name>
+        <name xml:lang="en">Pass</name>
+    </item>
+    <item>
+        <id>2015</id>
+        <geonames>H.BAY</geonames>
+        <wikidata>Q39594</wikidata>
+        <name xml:lang="de">Bucht</name>
+        <name xml:lang="en">Bay</name>
+    </item>
+    <item>
+        <id>2016</id>
+        <geonames>A.ADM2H</geonames>
+        <wikidata>Q134969188</wikidata>
+        <name xml:lang="de">historische Verwaltungseinheit 2. Ordnung</name>
+        <name xml:lang="en">Historical second-order administrative division</name>
+    </item>
+    <item>
+        <id>2017</id>
+        <geonames>H.CAPG</geonames>
+        <wikidata>Q878077</wikidata>
+        <name xml:lang="de">Eiskappe</name>
+        <name xml:lang="en">Ice cap</name>
+    </item>
+    <item>
+        <id>2018</id>
+        <geonames>S.GHSE</geonames>
+        <wikidata>Q2460422</wikidata>
+        <name xml:lang="de">Gästehaus</name>
+        <name xml:lang="en">Guesthouse</name>
+    </item>
+    <item>
+        <id>2022</id>
+        <geonames>S.SPA</geonames>
+        <wikidata>Q1341387</wikidata>
+        <name xml:lang="de">Kurort</name>
+        <name xml:lang="en">Spa town</name>
+    </item>
+    <item>
+        <id>2023</id>
+        <geonames>T.PEN</geonames>
+        <wikidata>Q34763</wikidata>
+        <name xml:lang="de">Halbinsel</name>
+        <name xml:lang="en">Peninsula</name>
+    </item>
+    <item>
+        <id>2024</id>
+        <geonames>S.HUT</geonames>
+        <wikidata>Q5784097</wikidata>
+        <name xml:lang="de">Hütte</name>
+        <name xml:lang="en">Hut</name>
+    </item>
+    <item>
+        <id>2025</id>
+        <geonames>S.GDN</geonames>
+        <wikidata>Q1107656</wikidata>
+        <name xml:lang="de">Garten</name>
+        <name xml:lang="en">Garden</name>
+    </item>
+    <item>
+        <id>2026</id>
+        <geonames>H.STRT</geonames>
+        <wikidata>Q37901</wikidata>
+        <name xml:lang="de">Meerenge</name>
+        <name xml:lang="en">Strait</name>
+    </item>
+    <item>
+        <id>2027</id>
+        <geonames>T.SPUR</geonames>
+        <wikidata>Q1400565</wikidata>
+        <name xml:lang="de">Bergsporn</name>
+        <name xml:lang="en">Mountain spur</name>
+    </item>
+    <item>
+        <id>2031</id>
+        <geonames>S.BUSTP</geonames>
+        <wikidata>Q953806</wikidata>
+        <name xml:lang="de">Bushaltestelle</name>
+        <name xml:lang="en">Bus stop</name>
+    </item>
+    <item>
+        <id>2032</id>
+        <geonames>H.STMA</geonames>
+        <wikidata>Q661702</wikidata>
+        <name xml:lang="de">Nebenarm</name>
+        <name xml:lang="en">Anabranch</name>
+    </item>
+    <item>
+        <id>2033</id>
+        <geonames>H.CNLN</geonames>
+        <wikidata>Q12284</wikidata>
+        <name xml:lang="de">Schifffahrtskanal</name>
+        <name xml:lang="en">Navigation canal</name>
+    </item>
+    <item>
+        <id>2035</id>
+        <geonames>H.FJD</geonames>
+        <wikidata>Q45776</wikidata>
+        <name xml:lang="de">Fjord</name>
+        <name xml:lang="en">Fjord</name>
+    </item>
+    <item>
+        <id>2037</id>
+        <geonames>R.PRMN</geonames>
+        <wikidata>Q787113</wikidata>
+        <name xml:lang="de">Promenade</name>
+        <name xml:lang="en">Promenade</name>
+    </item>
+    <item>
+        <id>2039</id>
+        <geonames>T.CLF</geonames>
+        <wikidata>Q107679</wikidata>
+        <name xml:lang="de">Klippe</name>
+        <name xml:lang="en">Cliff</name>
+    </item>
+    <item>
+        <id>2040</id>
+        <geonames>L.CST</geonames>
+        <wikidata>Q93352</wikidata>
+        <name xml:lang="de">Küste</name>
+        <name xml:lang="en">Coast</name>
+    </item>
+    <item>
+        <id>2041</id>
+        <geonames>T.ISLET</geonames>
+        <wikidata>Q207524</wikidata>
+        <name xml:lang="de">Inselchen</name>
+        <name xml:lang="en">Islet</name>
+    </item>
+    <item>
+        <id>2042</id>
+        <geonames>H.PNDS</geonames>
+        <wikidata>Q42055295</wikidata>
+        <name xml:lang="de">Teiche</name>
+        <name xml:lang="en">Ponds</name>
+    </item>
+    <item>
+        <id>2043</id>
+        <geonames>T.PLN</geonames>
+        <wikidata>Q160091</wikidata>
+        <name xml:lang="de">Ebene</name>
+        <name xml:lang="en">Plain</name>
+    </item>
+    <item>
+        <id>2046</id>
+        <geonames>S.ARCH</geonames>
+        <name xml:lang="de">Bogen</name>
+        <name xml:lang="en">Arch</name>
+    </item>
+    <item>
+        <id>2047</id>
+        <geonames>T.DSRT</geonames>
+        <wikidata>Q8514</wikidata>
+        <name xml:lang="de">Wüste</name>
+        <name xml:lang="en">Desert</name>
+    </item>
+    <item>
+        <id>2050</id>
+        <geonames>H.GULF</geonames>
+        <wikidata>Q1322134</wikidata>
+        <name xml:lang="de">Golf</name>
+        <name xml:lang="en">Gulf</name>
+    </item>
+    <item>
+        <id>2051</id>
+        <geonames>T.RK</geonames>
+        <wikidata>Q1404150</wikidata>
+        <name xml:lang="de">Felsen</name>
+        <name xml:lang="en">Rock</name>
+    </item>
+    <item>
+        <id>2052</id>
+        <geonames>S.RSTP</geonames>
+        <wikidata>Q55678</wikidata>
+        <name xml:lang="de">Bahnhaltestelle</name>
+        <name xml:lang="en">Railway stop</name>
+    </item>
+    <item>
+        <id>2053</id>
+        <geonames>H.RVN</geonames>
+        <wikidata>Q2042028</wikidata>
+        <name xml:lang="de">Klamm</name>
+        <name xml:lang="en">Ravine</name>
+    </item>
+    <item>
+        <id>2054</id>
+        <geonames>H.STMI</geonames>
+        <wikidata>Q16465938</wikidata>
+        <name xml:lang="de">periodischer Fluss</name>
+        <name xml:lang="en">Intermittent stream</name>
+    </item>
+    <item>
+        <id>3119</id>
+        <geonames>H.ESTY</geonames>
+        <wikidata>Q47053</wikidata>
+        <name xml:lang="de">Ästuar</name>
+        <name xml:lang="en">Estuary</name>
+    </item>
+    <item>
+        <id>3408</id>
+        <geonames>S.WALL</geonames>
+        <wikidata>Q42948</wikidata>
+        <name xml:lang="de">Mauer</name>
+        <name xml:lang="en">Wall</name>
+    </item>
+    <item>
+        <id>3431</id>
+        <geonames>S.TMPL</geonames>
+        <wikidata>Q44539</wikidata>
+        <name xml:lang="de">Tempel</name>
+        <name xml:lang="en">Temple</name>
+    </item>
+    <item>
+        <id>3438</id>
+        <wikidata>Q131295</wikidata>
+        <name xml:lang="de">Bordell</name>
+        <name xml:lang="en">Brothel</name>
+    </item>
+    <item>
+        <id>3442</id>
+        <wikidata>Q718966</wikidata>
+        <name xml:lang="de">Ordination</name>
+        <name xml:lang="en">Medical practice</name>
+    </item>
+    <item>
+        <id>3447</id>
+        <geonames>S.PRN</geonames>
+        <wikidata>Q40357</wikidata>
+        <name xml:lang="de">Gefängnis</name>
+        <name xml:lang="en">Prison</name>
+    </item>
+    <item>
+        <id>3476</id>
+        <geonames>P.PPLQ</geonames>
+        <wikidata>Q74047</wikidata>
+        <name xml:lang="de">verlassene Ortschaft</name>
+        <name xml:lang="en">Abandoned populated place</name>
+    </item>
+    <item>
+        <id>3660</id>
+        <geonames>A.ADM1H</geonames>
+        <wikidata>Q134969189</wikidata>
+        <name xml:lang="de">historische Verwaltungseinheit 1. Ordnung</name>
+        <name xml:lang="en">Historical first-order administrative division</name>
+    </item>
+    <item>
+        <id>3661</id>
+        <geonames>A.ADM5</geonames>
+        <wikidata>Q15640612</wikidata>
+        <name xml:lang="de">Verwaltungseinheit 5. Ordnung</name>
+        <name xml:lang="en">Fifth-order administrative division</name>
+    </item>
+    <item>
+        <id>3663</id>
+        <geonames>A.ADMDH</geonames>
+        <wikidata>Q19832712</wikidata>
+        <name xml:lang="de">historische Verwaltungseinheit</name>
+        <name xml:lang="en">Historical administrative division</name>
+    </item>
+    <item>
+        <id>3708</id>
+        <geonames>H.HBR</geonames>
+        <wikidata>Q283202</wikidata>
+        <name xml:lang="de">Naturhafen</name>
+        <name xml:lang="en">Natural harbour</name>
+    </item>
+    <item>
+        <id>3798</id>
+        <geonames>L.FLD</geonames>
+        <wikidata>Q188869</wikidata>
+        <name xml:lang="de">Feld</name>
+        <name xml:lang="en">Field</name>
+    </item>
+    <item>
+        <id>3804</id>
+        <geonames>L.LAND</geonames>
+        <wikidata>Q111340148</wikidata>
+        <name xml:lang="de">arktisches Land</name>
+        <name xml:lang="en">Arctic land</name>
+    </item>
+    <item>
+        <id>3829</id>
+        <geonames>P.PPLR</geonames>
+        <wikidata>Q134969201</wikidata>
+        <name xml:lang="de">religiöse Siedlung</name>
+        <name xml:lang="en">Religious settlement</name>
+    </item>
+    <item>
+        <id>3846</id>
+        <geonames>R.TNL</geonames>
+        <wikidata>Q44377</wikidata>
+        <name xml:lang="de">Tunnel</name>
+        <name xml:lang="en">Tunnel</name>
+    </item>
+    <item>
+        <id>3858</id>
+        <geonames>S.AMTH</geonames>
+        <wikidata>Q54831</wikidata>
+        <name xml:lang="de">Amphitheater</name>
+        <name xml:lang="en">Amphitheatre</name>
+    </item>
+    <item>
+        <id>3860</id>
+        <geonames>S.ARCHV</geonames>
+        <wikidata>Q166118</wikidata>
+        <name xml:lang="de">Archiv</name>
+        <name xml:lang="en">Archive</name>
+    </item>
+    <item>
+        <id>3876</id>
+        <geonames>S.BUR</geonames>
+        <wikidata>Q111340496</wikidata>
+        <name xml:lang="de">Grabhöhle</name>
+        <name xml:lang="en">Burial cave</name>
+    </item>
+    <item>
+        <id>3879</id>
+        <geonames>S.CAVE</geonames>
+        <wikidata>Q35509</wikidata>
+        <name xml:lang="de">Höhle</name>
+        <name xml:lang="en">Cave</name>
+    </item>
+    <item>
+        <id>3897</id>
+        <geonames>S.CTRR</geonames>
+        <wikidata>Q111340162</wikidata>
+        <name xml:lang="de">religiöses Zentrum</name>
+        <name xml:lang="en">Religious center</name>
+    </item>
+    <item>
+        <id>3921</id>
+        <geonames>S.GATE</geonames>
+        <wikidata>Q53060</wikidata>
+        <name xml:lang="de">Tor</name>
+        <name xml:lang="en">Gate</name>
+    </item>
+    <item>
+        <id>3929</id>
+        <geonames>S.HSEC</geonames>
+        <wikidata>Q16884952</wikidata>
+        <name xml:lang="de">Landhaus</name>
+        <name xml:lang="en">Country house</name>
+    </item>
+    <item>
+        <id>4002</id>
+        <geonames>S.PS</geonames>
+        <wikidata>Q159719</wikidata>
+        <name xml:lang="de">Kraftwerk</name>
+        <name xml:lang="en">Power station</name>
+    </item>
+    <item>
+        <id>4010</id>
+        <geonames>S.QUAY</geonames>
+        <wikidata>Q3543043</wikidata>
+        <name xml:lang="de">Kai</name>
+        <name xml:lang="en">Quay</name>
+    </item>
+    <item>
+        <id>4014</id>
+        <geonames>S.RECR</geonames>
+        <wikidata>Q1777138</wikidata>
+        <name xml:lang="de">Rennbahn</name>
+        <name xml:lang="en">Race track</name>
+    </item>
+    <item>
+        <id>4015</id>
+        <geonames>S.REST</geonames>
+        <wikidata>Q11707</wikidata>
+        <name xml:lang="de">Restaurant</name>
+        <name xml:lang="en">Restaurant</name>
+    </item>
+    <item>
+        <id>4024</id>
+        <geonames>S.RSTNQ</geonames>
+        <wikidata>Q4663385</wikidata>
+        <name xml:lang="de">aufgelassener Bahnhof</name>
+        <name xml:lang="en">Abandoned railway station</name>
+    </item>
+    <item>
+        <id>4041</id>
+        <geonames>S.STDM</geonames>
+        <wikidata>Q483110</wikidata>
+        <name xml:lang="de">Stadion</name>
+        <name xml:lang="en">Stadium</name>
+    </item>
+    <item>
+        <id>4054</id>
+        <geonames>S.TMB</geonames>
+        <wikidata>Q381885</wikidata>
+        <name xml:lang="de">Grabmal</name>
+        <name xml:lang="en">Tomb</name>
+    </item>
+    <item>
+        <id>4073</id>
+        <geonames>T.BAR</geonames>
+        <wikidata>Q478251</wikidata>
+        <name xml:lang="de">Barre</name>
+        <name xml:lang="en">Bar (landform)</name>
+    </item>
+    <item>
+        <id>4090</id>
+        <geonames>T.DLTA</geonames>
+        <wikidata>Q43197</wikidata>
+        <name xml:lang="de">Delta</name>
+        <name xml:lang="en">Delta</name>
+    </item>
+    <item>
+        <id>4129</id>
+        <geonames>T.RDGE</geonames>
+        <wikidata>Q740445</wikidata>
+        <name xml:lang="de">Bergrücken</name>
+        <name xml:lang="en">Ridge</name>
+    </item>
+    <item>
+        <id>4140</id>
+        <geonames>T.SPIT</geonames>
+        <wikidata>Q217101</wikidata>
+        <name xml:lang="de">Nehrung</name>
+        <name xml:lang="en">Spit</name>
+    </item>
+    <item>
+        <id>4141</id>
+        <geonames>T.TAL</geonames>
+        <wikidata>Q111340296</wikidata>
+        <name xml:lang="de">Schutthalde</name>
+        <name xml:lang="en">Scree slope</name>
+    </item>
+    <item>
+        <id>4344</id>
+        <wikidata>Q132911</wikidata>
+        <name xml:lang="de">Lift</name>
+        <name xml:lang="en">Lift</name>
+    </item>
+    <item>
+        <id>4345</id>
+        <name xml:lang="de">Bahn</name>
+        <name xml:lang="en">Railway</name>
+    </item>
+    <item>
+        <id>4346</id>
+        <wikidata>Q2451751</wikidata>
+        <name xml:lang="de">Stiege</name>
+        <name xml:lang="en">Stairs</name>
+    </item>
+    <item>
+        <id>4347</id>
+        <wikidata>Q188507</wikidata>
+        <name xml:lang="de">Wohnung</name>
+        <name xml:lang="en">Apartment</name>
+    </item>
+    <item>
+        <id>4348</id>
+        <wikidata>Q2082774</wikidata>
+        <name xml:lang="de">Alm</name>
+        <name xml:lang="en">Alpine pasture</name>
+    </item>
+    <item>
+        <id>4349</id>
+        <geonames>S.MN</geonames>
+        <wikidata>Q820477</wikidata>
+        <name xml:lang="de">Bergwerk</name>
+        <name xml:lang="en">Mine</name>
+    </item>
+    <item>
+        <id>4350</id>
+        <geonames>S.LTHSE</geonames>
+        <wikidata>Q39715</wikidata>
+        <name xml:lang="de">Leuchtturm</name>
+        <name xml:lang="en">Lighthouse</name>
+    </item>
+    <item>
+        <id>4351</id>
+        <wikidata>Q2948561</wikidata>
+        <name xml:lang="de">Ausstellungsgelände</name>
+        <name xml:lang="en">Exhibition grounds</name>
+    </item>
+    <item>
+        <id>4353</id>
+        <wikidata>Q97495053</wikidata>
+        <name xml:lang="de">Einkaufspassage</name>
+        <name xml:lang="en">Shopping arcade</name>
+    </item>
+    <item>
+        <id>4354</id>
+        <geonames>V.FRST</geonames>
+        <wikidata>Q4421</wikidata>
+        <name xml:lang="de">Wald</name>
+        <name xml:lang="en">Forest</name>
+    </item>
+    <item>
+        <id>4355</id>
+        <wikidata>Q23790</wikidata>
+        <name xml:lang="de">Naturdenkmal</name>
+        <name xml:lang="en">Natural monument</name>
+    </item>
+    <item>
+        <id>4356</id>
+        <geonames>V.MDW</geonames>
+        <wikidata>Q7777019</wikidata>
+        <name xml:lang="de">Wiese</name>
+        <name xml:lang="en">Meadow</name>
+    </item>
+    <item>
+        <id>4358</id>
+        <geonames>S.SYG</geonames>
+        <wikidata>Q34627</wikidata>
+        <name xml:lang="de">Synagoge</name>
+        <name xml:lang="en">Synagogue</name>
+    </item>
+    <item>
+        <id>4359</id>
+        <wikidata>Q483453</wikidata>
+        <name xml:lang="de">Brunnen</name>
+        <name xml:lang="en">Fountain</name>
+    </item>
+    <item>
+        <id>4370</id>
+        <geonames>S.CTHSE</geonames>
+        <wikidata>Q1137809</wikidata>
+        <name xml:lang="de">Gericht</name>
+        <name xml:lang="en">Court</name>
+    </item>
+    <item>
+        <id>4371</id>
+        <geonames>S.CSNO</geonames>
+        <wikidata>Q133215</wikidata>
+        <name xml:lang="de">Casino</name>
+        <name xml:lang="en">Casino</name>
+    </item>
+    <item>
+        <id>4373</id>
+        <wikidata>Q9332842</wikidata>
+        <name xml:lang="de">Saal</name>
+        <name xml:lang="en">Hall</name>
+    </item>
+    <item>
+        <id>4374</id>
+        <wikidata>Q137924352</wikidata>
+        <name xml:lang="de">Konditorei</name>
+        <name xml:lang="en">Confectionery</name>
+    </item>
+    <item>
+        <id>4375</id>
+        <wikidata>Q148319</wikidata>
+        <name xml:lang="de">Planetarium</name>
+        <name xml:lang="en">Planetarium</name>
+    </item>
+    <item>
+        <id>4376</id>
+        <geonames>S.OBPT</geonames>
+        <wikidata>Q6017969</wikidata>
+        <name xml:lang="de">Aussichtspunkt</name>
+        <name xml:lang="en">Viewpoint</name>
+    </item>
+    <item>
+        <id>4378</id>
+        <wikidata>Q108266065</wikidata>
+        <name xml:lang="de">Vergnügungseinrichtung</name>
+        <name xml:lang="en">Entertainment facility</name>
+    </item>
+    <item>
+        <id>4379</id>
+        <wikidata>Q672070</wikidata>
+        <name xml:lang="de">Fotoatelier</name>
+        <name xml:lang="en">Photographic studio</name>
+    </item>
+    <item>
+        <id>4380</id>
+        <wikidata>Q217107</wikidata>
+        <name xml:lang="de">Reisebüro</name>
+        <name xml:lang="en">Travel agency</name>
+    </item>
+    <item>
+        <id>4381</id>
+        <wikidata>Q2281788</wikidata>
+        <name xml:lang="de">Aquarium</name>
+        <name xml:lang="en">Aquarium</name>
+    </item>
+    <item>
+        <id>4383</id>
+        <wikidata>Q746628</wikidata>
+        <name xml:lang="de">Atelier</name>
+        <name xml:lang="en">Studio</name>
+    </item>
+    <item>
+        <id>4384</id>
+        <wikidata>Q2085381</wikidata>
+        <name xml:lang="de">Verlag</name>
+        <name xml:lang="en">Publishing house</name>
+    </item>
+    <item>
+        <id>4386</id>
+        <geonames>T.GRGE</geonames>
+        <wikidata>Q3699460</wikidata>
+        <name xml:lang="de">Schlucht</name>
+        <name xml:lang="en">Gorge</name>
+    </item>
+    <item>
+        <id>4387</id>
+        <name xml:lang="de">Mineralmoorlager</name>
+        <name xml:lang="en">Peat deposit</name>
+    </item>
+    <item>
+        <id>4389</id>
+        <wikidata>Q216107</wikidata>
+        <name xml:lang="de">Kaufhaus</name>
+        <name xml:lang="en">Department store</name>
+    </item>
+    <item>
+        <id>4390</id>
+        <geonames>S.FT</geonames>
+        <wikidata>Q57821</wikidata>
+        <name xml:lang="de">Festung</name>
+        <name xml:lang="en">Fortress</name>
+    </item>
+    <item>
+        <id>4391</id>
+        <geonames>H.CNL</geonames>
+        <wikidata>Q12284</wikidata>
+        <name xml:lang="de">Kanal</name>
+        <name xml:lang="en">Canal</name>
+    </item>
+    <item>
+        <id>4393</id>
+        <geonames>S.MSQE</geonames>
+        <wikidata>Q32815</wikidata>
+        <name xml:lang="de">Moschee</name>
+        <name xml:lang="en">Mosque</name>
+    </item>
+    <item>
+        <id>4394</id>
+        <wikidata>Q16748868</wikidata>
+        <name xml:lang="de">Stadtmauer</name>
+        <name xml:lang="en">City wall</name>
+    </item>
+    <item>
+        <id>4396</id>
+        <geonames>S.AIRP</geonames>
+        <wikidata>Q1248784</wikidata>
+        <name xml:lang="de">Flughafen</name>
+        <name xml:lang="en">Airport</name>
+    </item>
+    <item>
+        <id>4397</id>
+        <wikidata>Q1762059</wikidata>
+        <name xml:lang="de">Filmgesellschaft</name>
+        <name xml:lang="en">Film company</name>
+    </item>
+    <item>
+        <id>4400</id>
+        <geonames>S.TOWR</geonames>
+        <wikidata>Q12518</wikidata>
+        <name xml:lang="de">Turm</name>
+        <name xml:lang="en">Tower</name>
+    </item>
+    <item>
+        <id>4401</id>
+        <geonames>S.FYT</geonames>
+        <wikidata>Q4303352</wikidata>
+        <name xml:lang="de">Fährterminal</name>
+        <name xml:lang="en">Ferry terminal</name>
+    </item>
+    <item>
+        <id>4406</id>
+        <wikidata>Q548662</wikidata>
+        <name xml:lang="de">Haltestelle</name>
+        <name xml:lang="en">Stop</name>
+    </item>
+    <item>
+        <id>4407</id>
+        <wikidata>Q152081</wikidata>
+        <name xml:lang="de">Konzentrations- und Vernichtungslager</name>
+        <name xml:lang="en">Concentration and extermination camp</name>
+    </item>
+    <item>
+        <id>4408</id>
+        <geonames>H.FLLS</geonames>
+        <wikidata>Q34038</wikidata>
+        <name xml:lang="de">Wasserfall</name>
+        <name xml:lang="en">Waterfall</name>
+    </item>
+    <item>
+        <id>4409</id>
+        <geonames>S.LDNG</geonames>
+        <wikidata>Q16938673</wikidata>
+        <name xml:lang="de">Schifflände</name>
+        <name xml:lang="en">Landing stage</name>
+    </item>
+    <item>
+        <id>4410</id>
+        <geonames>H.PND</geonames>
+        <wikidata>Q3253281</wikidata>
+        <name xml:lang="de">Teich</name>
+        <name xml:lang="en">Pond</name>
+    </item>
+    <item>
+        <id>4414</id>
+        <wikidata>Q656720</wikidata>
+        <name xml:lang="de">Werkstatt</name>
+        <name xml:lang="en">Workshop</name>
+    </item>
+    <item>
+        <id>4420</id>
+        <wikidata>Q741118</wikidata>
+        <name xml:lang="de">Tennisplatz</name>
+        <name xml:lang="en">Tennis court</name>
+    </item>
+    <item>
+        <id>4484</id>
+        <geonames>T.SLP</geonames>
+        <wikidata>Q944588</wikidata>
+        <name xml:lang="de">Hang</name>
+        <name xml:lang="en">Slope</name>
+    </item>
+    <item>
+        <id>4485</id>
+        <name xml:lang="de">Dienstleistungsunternehmen</name>
+        <name xml:lang="en">Service company</name>
+    </item>
+    <item>
+        <id>4487</id>
+        <name xml:lang="de">Konzertdirektion</name>
+        <name xml:lang="en">Concert agency</name>
+    </item>
+    <item>
+        <id>4489</id>
+        <wikidata>Q9209474</wikidata>
+        <name xml:lang="de">Auktionshaus</name>
+        <name xml:lang="en">Auction house</name>
+    </item>
+    <item>
+        <id>4490</id>
+        <geonames>S.MALL</geonames>
+        <wikidata>Q31374404</wikidata>
+        <name xml:lang="de">Einkaufszentrum</name>
+        <name xml:lang="en">Shopping mall</name>
+    </item>
+    <item>
+        <id>4496</id>
+        <wikidata>Q167346</wikidata>
+        <name xml:lang="de">Botanischer Garten</name>
+        <name xml:lang="en">Botanical garden</name>
+    </item>
+    <item>
+        <id>4501</id>
+        <geonames>H.SPNG</geonames>
+        <wikidata>Q124714</wikidata>
+        <name xml:lang="de">Quelle</name>
+        <name xml:lang="en">Spring</name>
+    </item>
+    <item>
+        <id>4503</id>
+        <geonames>S.GRVE</geonames>
+        <wikidata>Q173387</wikidata>
+        <name xml:lang="de">Grab</name>
+        <name xml:lang="en">Grave</name>
+    </item>
+    <item>
+        <id>4967</id>
+        <name xml:lang="de">Sammellager</name>
+        <name xml:lang="en">Assembly camp</name>
+    </item>
+    <item>
+        <id>5071</id>
+        <geonames>S.PO</geonames>
+        <wikidata>Q35054</wikidata>
+        <name xml:lang="de">Postamt</name>
+        <name xml:lang="en">Post office</name>
+    </item>
+    <item>
+        <id>5072</id>
+        <wikidata>Q98543681</wikidata>
+        <name xml:lang="de">Telegrafenamt</name>
+        <name xml:lang="en">Telegraph office</name>
+    </item>
+    <item>
+        <id>5074</id>
+        <name xml:lang="de">Postrayon</name>
+        <name xml:lang="en">Postal district</name>
+    </item>
+    <item>
+        <id>5114</id>
+        <wikidata>Q1060829</wikidata>
+        <name xml:lang="de">Konzerthaus</name>
+        <name xml:lang="en">Concert house</name>
+    </item>
+    <item>
+        <id>5118</id>
+        <name xml:lang="de">Veranstaltungssaal</name>
+        <name xml:lang="en">Event hall</name>
+    </item>
+    <item>
+        <id>5240</id>
+        <geonames>S.GOVL</geonames>
+        <wikidata>Q134969212</wikidata>
+        <name xml:lang="de">Rathaus</name>
+        <name xml:lang="en">Town hall</name>
+    </item>
+    <item>
+        <id>5249</id>
+        <geonames>S.BRKS</geonames>
+        <wikidata>Q131263</wikidata>
+        <name xml:lang="de">Kaserne</name>
+        <name xml:lang="en">Barracks</name>
+    </item>
+</list>

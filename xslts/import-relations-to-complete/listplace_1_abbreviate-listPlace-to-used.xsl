@@ -65,8 +65,9 @@
                 <xsl:text>Vienna, Austria</xsl:text>
             </xsl:element>
             <xsl:element name="availability" namespace="http://www.tei-c.org/ns/1.0">
-                <xsl:element name="p" namespace="http://www.tei-c.org/ns/1.0">
-                    <xsl:text>CC BY</xsl:text>
+                <xsl:element name="licence" namespace="http://www.tei-c.org/ns/1.0">
+                    <xsl:attribute name="target">https://creativecommons.org/licenses/by/4.0/</xsl:attribute>
+                    <xsl:text>CC BY 4.0</xsl:text>
                 </xsl:element>
             </xsl:element>
             <xsl:element name="date" namespace="http://www.tei-c.org/ns/1.0">

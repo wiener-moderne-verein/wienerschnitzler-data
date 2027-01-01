@@ -2,6 +2,12 @@ name: Update Data from PMB
 
 on:
   workflow_dispatch:
+    inputs:
+      release:
+        description: 'Bei geänderten Daten ein Release anlegen (wird dauerhaft auf Zenodo archiviert)'
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -65,3 +71,13 @@ jobs:
           git add -f data README.md LICENSE
           git commit -m "Datenstand $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push --force origin data-deploy:data
+
+  release:
+    needs: update-data
+    if: ${{ inputs.release }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release.yml
+    with:
+      only_if_changed: true
+      notes: 'Automatisches Release nach der Aktualisierung der Daten aus PMB.'

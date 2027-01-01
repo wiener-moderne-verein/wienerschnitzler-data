@@ -1,0 +1,106 @@
+name: Release für Zenodo
+
+# Zenodo archiviert den Inhalt des Release-Tags. Die erzeugten Dateien
+# (data/editions) liegen aber nur auf dem data-Branch. Dieser Workflow baut
+# deshalb einen Commit aus main + data/editions, der nur über den Tag
+# erreichbar ist (main bleibt frei von erzeugten Dateien), und legt darauf
+# das Release an. Den Rest erledigt der Zenodo-Webhook.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version, z. B. 2027.02.0'
+        required: true
+        type: string
+      notes:
+        description: 'Was hat sich geändert? (steht in den Release-Notizen)'
+        required: false
+        type: string
+      dry_run:
+        description: 'Probelauf: alles prüfen, aber nichts veröffentlichen'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version }}
+      NOTES: ${{ inputs.notes }}
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Version prüfen
+        run: |
+          if ! [[ "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]+$ ]]; then
+            echo "::error::Version muss die Form JJJJ.MM.N haben, z. B. 2027.02.0"
+            exit 1
+          fi
+          if [ -n "$(git ls-remote origin "refs/tags/$VERSION")" ]; then
+            echo "::error::Den Tag $VERSION gibt es bereits."
+            exit 1
+          fi
+
+      - name: Erzeugte Dateien vom data-Branch übernehmen
+        run: |
+          git fetch --depth=1 origin data
+          # data/indices wird bei jedem Lauf von update-data.yml auf beide
+          # Branches geschrieben. Unterschiede bedeuten, dass die erzeugten
+          # Dateien nicht zum Stand von main gehören.
+          if ! git diff --quiet HEAD:data/indices FETCH_HEAD:data/indices; then
+            echo "::error::main und data-Branch haben verschiedene Datenstände. Bitte zuerst den Workflow „Update Data from PMB“ ausführen."
+            exit 1
+          fi
+          DATENSTAND="$(git log -1 --format=%s FETCH_HEAD)"
+          echo "DATENSTAND=$DATENSTAND" >> "$GITHUB_ENV"
+          git checkout FETCH_HEAD -- data/editions
+          for f in \
+            data/editions/csv/complete.csv \
+            data/editions/xml/wienerschnitzler_complete.xml \
+            data/editions/xml/wienerschnitzler_complete_nested.xml \
+            data/editions/xml/wienerschnitzler_distinctPlaces.xml \
+            data/editions/geojson/wienerschnitzler_distinctPlaces.geojson \
+            data/editions/json/wienerschnitzler_timeline.json \
+            .zenodo.json CITATION.cff LICENSE; do
+            [ -s "$f" ] || { echo "::error::$f fehlt oder ist leer."; exit 1; }
+          done
+          python3 -m json.tool .zenodo.json > /dev/null
+
+      - name: Release-Commit erstellen
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git commit -q -m "Release $VERSION ($DATENSTAND)"
+          git archive --format=zip -o "$RUNNER_TEMP/archiv.zip" HEAD
+          {
+            echo "### Release $VERSION"
+            echo "- $DATENSTAND"
+            echo "- erzeugte Dateien: $(git ls-files data/editions | wc -l)"
+            echo "- Größe des Archivs: $(du -h "$RUNNER_TEMP/archiv.zip" | cut -f1)"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Tag und Release veröffentlichen
+        if: ${{ !inputs.dry_run }}
+        run: |
+          {
+            if [ -n "$NOTES" ]; then printf '%s\n\n' "$NOTES"; fi
+            echo "Dieses Archiv enthält die Quelldaten, die Transformationspipeline und die erzeugten Dateien (XML, GeoJSON, JSON, CSV) in \`data/editions/\`. $DATENSTAND."
+            echo
+            echo "DOI (immer neueste Version): https://doi.org/10.5281/zenodo.20309135"
+          } > "$RUNNER_TEMP/notes.md"
+          git tag "$VERSION"
+          git push origin "refs/tags/$VERSION"
+          gh release create "$VERSION" --verify-tag --title "$VERSION" --notes-file "$RUNNER_TEMP/notes.md"

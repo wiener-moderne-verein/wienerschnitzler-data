@@ -14,6 +14,10 @@ Die Daten werden im Rahmen des Forschungsprojekts „Wiener Schnitzler – Schni
 * __main__ contains the source data (`input-data/`, `data/indices/`) and the transformation pipeline.
 * __data__ contains the generated output data (`data/editions/`). It is recreated as a single commit by the update workflow on every run, so always fetch the latest state from there, e.g. `https://raw.githubusercontent.com/wiener-moderne-verein/wienerschnitzler-data/data/data/editions/...`
 
+## Releases
+
+Create releases with the workflow __Release für Zenodo__ (Actions → Run workflow), not via the GitHub release form. It combines `main` with the generated files from the `data` branch in one tagged commit, so that the version archived on Zenodo contains source data, pipeline and output. Run __Update Data from PMB__ first if the data should be refreshed; the option `dry_run` checks everything without publishing.
+
 ## XML Data
 
 The repository includes three XML files containing the complete data ('./data/editions/xml'):

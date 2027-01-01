@@ -16,7 +16,7 @@ Die Daten werden im Rahmen des Forschungsprojekts „Wiener Schnitzler – Schni
 
 ## Releases
 
-Running __Update Data from PMB__ automatically creates a release if the data has changed since the last one (changed date stamps alone do not count). Zenodo archives every release permanently; untick the option `release` to update the data without publishing a version.
+On the last day of each month a release is created automatically if the data on the `data` branch has changed since the last release (changed date stamps alone do not count). Zenodo archives every release permanently.
 
 Releases can also be created by hand with the workflow __Release für Zenodo__ (Actions → Run workflow), for example after changes to the pipeline or the metadata. Do not use the GitHub release form: the workflow combines `main` with the generated files from the `data` branch in one tagged commit, so that the archived version contains source data, pipeline and output. Versions are numbered `YYYY.MM.N`; if left empty, the next free number is used. The option `dry_run` checks everything without publishing.
 

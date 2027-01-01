@@ -6,9 +6,9 @@ name: Release für Zenodo
 # erreichbar ist (main bleibt frei von erzeugten Dateien), und legt darauf
 # das Release an. Den Rest erledigt der Zenodo-Webhook.
 #
-# Aufruf entweder von Hand oder automatisch am Ende von update-data.yml. Im
+# Aufruf entweder von Hand oder automatisch am letzten Tag des Monats. Im
 # automatischen Fall entsteht nur dann ein Release, wenn sich die Daten seit
-# dem letzten Release inhaltlich geändert haben (only_if_changed).
+# dem letzten Release inhaltlich geändert haben.
 
 on:
   workflow_dispatch:
@@ -26,22 +26,11 @@ on:
         required: false
         type: boolean
         default: false
-  workflow_call:
-    inputs:
-      version:
-        required: false
-        type: string
-      notes:
-        required: false
-        type: string
-      dry_run:
-        required: false
-        type: boolean
-        default: false
-      only_if_changed:
-        required: false
-        type: boolean
-        default: false
+  schedule:
+    # „Monatsletzter“ lässt sich in Cron nicht ausdrücken: täglich vom 28. bis
+    # 31., der Job „termin“ lässt nur den letzten Tag durch. 18:17 UTC lässt
+    # genug Abstand zu Mitternacht, falls GitHub den Lauf verspätet startet.
+    - cron: '17 18 28-31 * *'
 
 permissions:
   contents: write
@@ -50,11 +39,29 @@ concurrency:
   group: release
 
 jobs:
+  termin:
+    runs-on: ubuntu-latest
+    outputs:
+      faellig: ${{ steps.pruefen.outputs.faellig }}
+    steps:
+      - name: Ist heute der letzte Tag des Monats?
+        id: pruefen
+        env:
+          EREIGNIS: ${{ github.event_name }}
+        run: |
+          if [ "$EREIGNIS" != "schedule" ] || [ "$(TZ=Europe/Vienna date -d tomorrow +%d)" = "01" ]; then
+            echo "faellig=true" | tee -a "$GITHUB_OUTPUT"
+          else
+            echo "faellig=false" | tee -a "$GITHUB_OUTPUT"
+          fi
+
   release:
+    needs: termin
+    if: ${{ needs.termin.outputs.faellig == 'true' }}
     runs-on: ubuntu-latest
     env:
       VERSION_EINGABE: ${{ inputs.version }}
-      NOTES: ${{ inputs.notes }}
+      NOTES: ${{ inputs.notes || (github.event_name == 'schedule' && 'Automatisches Monatsrelease.') || '' }}
       GH_TOKEN: ${{ github.token }}
 
     steps:
@@ -111,7 +118,7 @@ jobs:
           python3 -m json.tool .zenodo.json > /dev/null
 
       - name: Auf inhaltliche Änderungen prüfen
-        if: ${{ inputs.only_if_changed }}
+        if: ${{ github.event_name == 'schedule' }}
         run: |
           if [ -n "$LETZTES_RELEASE" ]; then
             git fetch --depth=1 origin "refs/tags/$LETZTES_RELEASE"

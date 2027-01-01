@@ -1,5 +1,8 @@
 # wienerschnitzler-data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20309135.svg)](https://doi.org/10.5281/zenodo.20309135)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 This repository contains georeferenced data enabling a precise, day-by-day visualization of Arthur Schnitzler's (1862–1931) whereabouts throughout his entire adult life.
 
 Dieses Repository enthält georeferenzierte Daten, die eine taggenaue Darstellung der Aufenthaltsorte von Arthur Schnitzler (1862–1931) während seines gesamten Erwachsenenlebens ermöglichen.
@@ -41,6 +44,10 @@ All GeoJSON output is minified. Days or periods with fewer than two distinct coo
 * between larger geographic entitities "p" (country, city, village) vs. "a" for smaller ones (streets, houses, monuments)
 * __uebersicht.json__ contains, for each day, the list of places ("places", as a preformatted German string) and a counter ("weight") for the number of distinct places of that day
 
+## CSV
+
+* __complete.csv__ (`./data/editions/csv`) contains one row per place and day: ISO date, name, PMB id, latitude, longitude, type and Wikidata id. Coordinates use a decimal point (`48.21275`).
+
 ## Import Data ##
 
 The main source for all the data is PMB – Personen der Moderne Basis, https://pmb.acdh.oeaw.ac.at/ – and more specifically https://pmb.acdh.oeaw.ac.at/media/
@@ -62,3 +69,13 @@ Now several XSL-Transformations have to take place, most of them in this order:
 * transform wienerschnitzler_complete.xml to wienerschnitzler_complete_nested.xml (This has to be done in 2 steps: first run the transformation on the complete-file, then run the second transformation on the result complete_nested.xml-file)
 * transform wienerschnitzler_complete to wienerschnitzler_distinctPlaces
 * transform input-data/listplace.xml to data/editions/indices/listplace.xml (this abbreviates the listplace-file but is only up to date if the distinct-places-file was updated before)
+
+## Citation
+
+Martin Anton Müller, Laura Untner: Arthur Schnitzler: Georeferenzierte Aufenthaltsdaten (1862–1931). Zenodo, https://doi.org/10.5281/zenodo.20309135
+
+This DOI always resolves to the latest archived version; each release also has its own DOI on Zenodo.
+
+## License
+
+The contents of this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).

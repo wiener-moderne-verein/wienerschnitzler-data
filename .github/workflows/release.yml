@@ -5,13 +5,17 @@ name: Release für Zenodo
 # deshalb einen Commit aus main + data/editions, der nur über den Tag
 # erreichbar ist (main bleibt frei von erzeugten Dateien), und legt darauf
 # das Release an. Den Rest erledigt der Zenodo-Webhook.
+#
+# Aufruf entweder von Hand oder automatisch am letzten Tag des Monats. Im
+# automatischen Fall entsteht nur dann ein Release, wenn sich die Daten seit
+# dem letzten Release inhaltlich geändert haben.
 
 on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version, z. B. 2027.02.0'
-        required: true
+        description: 'Version, z. B. 2027.02.0 (leer: nächste freie Nummer im laufenden Monat)'
+        required: false
         type: string
       notes:
         description: 'Was hat sich geändert? (steht in den Release-Notizen)'
@@ -22,6 +26,11 @@ on:
         required: false
         type: boolean
         default: false
+  schedule:
+    # „Monatsletzter“ lässt sich in Cron nicht ausdrücken: täglich vom 28. bis
+    # 31., der Job „termin“ lässt nur den letzten Tag durch. 18:17 UTC lässt
+    # genug Abstand zu Mitternacht, falls GitHub den Lauf verspätet startet.
+    - cron: '17 18 28-31 * *'
 
 permissions:
   contents: write
@@ -30,11 +39,29 @@ concurrency:
   group: release
 
 jobs:
+  termin:
+    runs-on: ubuntu-latest
+    outputs:
+      faellig: ${{ steps.pruefen.outputs.faellig }}
+    steps:
+      - name: Ist heute der letzte Tag des Monats?
+        id: pruefen
+        env:
+          EREIGNIS: ${{ github.event_name }}
+        run: |
+          if [ "$EREIGNIS" != "schedule" ] || [ "$(TZ=Europe/Vienna date -d tomorrow +%d)" = "01" ]; then
+            echo "faellig=true" | tee -a "$GITHUB_OUTPUT"
+          else
+            echo "faellig=false" | tee -a "$GITHUB_OUTPUT"
+          fi
+
   release:
+    needs: termin
+    if: ${{ needs.termin.outputs.faellig == 'true' }}
     runs-on: ubuntu-latest
     env:
-      VERSION: ${{ inputs.version }}
-      NOTES: ${{ inputs.notes }}
+      VERSION_EINGABE: ${{ inputs.version }}
+      NOTES: ${{ inputs.notes || (github.event_name == 'schedule' && 'Automatisches Monatsrelease.') || '' }}
       GH_TOKEN: ${{ github.token }}
 
     steps:
@@ -43,12 +70,23 @@ jobs:
         with:
           ref: main
 
-      - name: Version prüfen
+      - name: Version bestimmen und prüfen
         run: |
+          git ls-remote --tags --refs origin | sed 's#.*refs/tags/##' \
+            | { grep -E '^[0-9]{4}\.[0-9]{2}\.[0-9]+$' || true; } | sort -V > "$RUNNER_TEMP/tags.txt"
+          echo "LETZTES_RELEASE=$(tail -n 1 "$RUNNER_TEMP/tags.txt")" >> "$GITHUB_ENV"
+          VERSION="$VERSION_EINGABE"
+          if [ -z "$VERSION" ]; then
+            MONAT="$(TZ=Europe/Vienna date +%Y.%m)"
+            LETZTE="$( { grep -F "$MONAT." "$RUNNER_TEMP/tags.txt" || true; } | tail -n 1)"
+            if [ -n "$LETZTE" ]; then VERSION="$MONAT.$(( 10#${LETZTE##*.} + 1 ))"; else VERSION="$MONAT.0"; fi
+          fi
+          echo "Version: $VERSION"
           if ! [[ "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]+$ ]]; then
             echo "::error::Version muss die Form JJJJ.MM.N haben, z. B. 2027.02.0"
             exit 1
           fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           if [ -n "$(git ls-remote origin "refs/tags/$VERSION")" ]; then
             echo "::error::Den Tag $VERSION gibt es bereits."
             exit 1
@@ -79,7 +117,27 @@ jobs:
           done
           python3 -m json.tool .zenodo.json > /dev/null
 
+      - name: Auf inhaltliche Änderungen prüfen
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          if [ -n "$LETZTES_RELEASE" ]; then
+            git fetch --depth=1 origin "refs/tags/$LETZTES_RELEASE"
+            # Die Datumszeilen im Kopf von listplace.xml ändern sich bei jedem
+            # Lauf und zählen nicht als Änderung.
+            git diff --cached --stat \
+              -I '^ *<date when="[^"]*">[^<]*</date>$' \
+              -I '^ *<change when-iso="[^"]*">serialized</change>$' \
+              FETCH_HEAD -- data/editions data/indices > "$RUNNER_TEMP/diff.txt"
+            if [ ! -s "$RUNNER_TEMP/diff.txt" ]; then
+              echo "Keine inhaltlichen Änderungen seit $LETZTES_RELEASE, kein neues Release." | tee -a "$GITHUB_STEP_SUMMARY"
+              echo "UNVERAENDERT=true" >> "$GITHUB_ENV"
+            else
+              tail -n 1 "$RUNNER_TEMP/diff.txt"
+            fi
+          fi
+
       - name: Release-Commit erstellen
+        if: ${{ env.UNVERAENDERT != 'true' }}
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
@@ -93,7 +151,7 @@ jobs:
           } | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Tag und Release veröffentlichen
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !inputs.dry_run && env.UNVERAENDERT != 'true' }}
         run: |
           {
             if [ -n "$NOTES" ]; then printf '%s\n\n' "$NOTES"; fi

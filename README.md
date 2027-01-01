@@ -16,7 +16,9 @@ Die Daten werden im Rahmen des Forschungsprojekts „Wiener Schnitzler – Schni
 
 ## Releases
 
-Create releases with the workflow __Release für Zenodo__ (Actions → Run workflow), not via the GitHub release form. It combines `main` with the generated files from the `data` branch in one tagged commit, so that the version archived on Zenodo contains source data, pipeline and output. Run __Update Data from PMB__ first if the data should be refreshed; the option `dry_run` checks everything without publishing.
+On the last day of each month a release is created automatically if the data on the `data` branch has changed since the last release (changed date stamps alone do not count). Zenodo archives every release permanently.
+
+Releases can also be created by hand with the workflow __Release für Zenodo__ (Actions → Run workflow), for example after changes to the pipeline or the metadata. Do not use the GitHub release form: the workflow combines `main` with the generated files from the `data` branch in one tagged commit, so that the archived version contains source data, pipeline and output. Versions are numbered `YYYY.MM.N`; if left empty, the next free number is used. The option `dry_run` checks everything without publishing.
 
 ## XML Data
 

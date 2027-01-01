@@ -32,9 +32,9 @@
                 <xsl:text>",</xsl:text>
                 <xsl:value-of select="$placeID"/>
                 <xsl:text>,"</xsl:text>
-                <xsl:value-of select="$placeLookuppi/tei:location[@type='coords']/tei:geo/substring-before(.,' ')"/>
+                <xsl:value-of select="$placeLookuppi/tei:location[@type='coords']/tei:geo/replace(substring-before(., ' '), ',', '.')"/>
                 <xsl:text>","</xsl:text>
-                <xsl:value-of select="$placeLookuppi/tei:location[@type='coords']/tei:geo/substring-after(.,' ')"/>
+                <xsl:value-of select="$placeLookuppi/tei:location[@type='coords']/tei:geo/replace(substring-after(., ' '), ',', '.')"/>
                 <xsl:text>","</xsl:text>
                 <xsl:value-of select="$placeLookuppi/tei:desc[@type='entity_type_literal']"/>
                 <xsl:text>"</xsl:text>
